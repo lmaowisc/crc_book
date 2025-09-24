@@ -1,6 +1,7 @@
 # Preface {.unnumbered .unlisted}
 
-This is a Quarto book.
+This is a Quarto book... So let's get started!
+
 
 
 ## Software conventions {.unnumbered}
@@ -9,7 +10,7 @@ This is a Quarto book.
 1 + 1
 ```
 
-To learn more about Quarto books visit <https://quarto.org/docs/books>.
+To learn more about Quarto books visit <https://quarto.org/docs/books>. 
 
 
 ## Acknowledgments {.unnumbered}
